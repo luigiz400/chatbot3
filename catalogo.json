@@ -1,0 +1,37 @@
+[
+  { "nombre": "Halo Infinite", "precio": 550, "plataforma": "Xbox Series X/S" },
+  { "nombre": "God of War Ragnarok", "precio": 850, "plataforma": "PS5" },
+  { "nombre": "The Legend of Zelda: Breath of the Wild", "precio": 600, "plataforma": "Nintendo Switch" },
+  
+  { "nombre": "Call of Duty Modern Warfare 3", "precio": 900, "plataforma": "PS5" },
+  { "nombre": "Call of Duty Modern Warfare 3", "precio": 850, "plataforma": "Xbox Series X/S" },
+  { "nombre": "Call of Duty Modern Warfare 3", "precio": 700, "plataforma": "PC" },
+
+  { "nombre": "GTA V", "precio": 450, "plataforma": "PS4" },
+  { "nombre": "GTA V", "precio": 600, "plataforma": "PS5" },
+  { "nombre": "GTA V", "precio": 500, "plataforma": "Xbox Series X/S" },
+
+  { "nombre": "Elden Ring", "precio": 750, "plataforma": "PS5" },
+  { "nombre": "Elden Ring", "precio": 700, "plataforma": "Xbox Series X/S" },
+  { "nombre": "Elden Ring", "precio": 650, "plataforma": "PC" },
+
+  { "nombre": "Spider-Man 2", "precio": 900, "plataforma": "PS5" },
+  { "nombre": "Mario Kart 8 Deluxe", "precio": 900, "plataforma": "Nintendo Switch" },
+  { "nombre": "Super Smash Bros Ultimate", "precio": 850, "plataforma": "Nintendo Switch" },
+  { "nombre": "FIFA 24", "precio": 650, "plataforma": "PS5" },
+  { "nombre": "FIFA 24", "precio": 600, "plataforma": "Xbox Series X/S" },
+  { "nombre": "FIFA 24", "precio": 550, "plataforma": "PC" },
+
+  { "nombre": "Cyberpunk 2077", "precio": 650, "plataforma": "PS5" },
+  { "nombre": "Cyberpunk 2077", "precio": 600, "plataforma": "Xbox Series X/S" },
+  { "nombre": "Cyberpunk 2077", "precio": 450, "plataforma": "PC" },
+
+  { "nombre": "Console PS5", "precio": 12500, "plataforma": "Sony" },
+  { "nombre": "PS5 Slim", "precio": 12800, "plataforma": "Sony" },
+  { "nombre": "Xbox Series X", "precio": 11500, "plataforma": "Microsoft" },
+  { "nombre": "Xbox Series S", "precio": 7500, "plataforma": "Microsoft" },
+  { "nombre": "Nintendo Switch OLED", "precio": 9500, "plataforma": "Nintendo" },
+  { "nombre": "Nintendo Switch Lite", "precio": 5800, "plataforma": "Nintendo" }
+]
+
+
